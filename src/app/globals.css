@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-950: #040b1a;
+  --color-navy-900: #071228;
+  --color-navy-850: #0a1833;
+  --color-navy-800: #0e1f40;
+  --color-navy-700: #18305c;
+  --color-line: #1c2f52;
+  --color-sky: #4cc3ff;
+  --color-sky-soft: #9fdcff;
+  --color-ink: #e8eef8;
+  --color-muted: #8ea3c4;
+  --color-ok: #3ccf91;
+  --color-warn: #f2b84b;
+  --color-bad: #f26b6b;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+}
+
+html { color-scheme: dark; }
+body { background: var(--color-navy-950); color: var(--color-ink); }
+
+.grid-bg {
+  background-image:
+    linear-gradient(rgba(76, 195, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(76, 195, 255, 0.04) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.num { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+
+:focus-visible { outline: 2px solid var(--color-sky); outline-offset: 2px; border-radius: 4px; }
+
+input[type="number"]::-webkit-inner-spin-button { opacity: 0.4; }
+
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+
+/* Grid children must be allowed to shrink so wide tables scroll inside their card instead of overflowing the viewport. */
+.grid > * { min-width: 0; }
