@@ -11,12 +11,14 @@ import { Partnership } from "@/components/sections/Partnership";
 import { Products } from "@/components/sections/Products";
 import { QuantLab } from "@/components/sections/QuantLab";
 import { SeriesA } from "@/components/sections/SeriesA";
+import { OrquestacionN4 } from "@/components/OrquestacionN4";
 
 export default function Home() {
   return (
     <>
       <Header />
       <main>
+        <OrquestacionN4 sitio="Pay Mex Bitinvestment" modulo="Inversión, fondo y Quant Lab" />
         <Overview />
         <Products />
         <Kiilonova />
