@@ -12,6 +12,7 @@ import { Products } from "@/components/sections/Products";
 import { QuantLab } from "@/components/sections/QuantLab";
 import { SeriesA } from "@/components/sections/SeriesA";
 import { OrquestacionN4 } from "@/components/OrquestacionN4";
+import { DualidadN4 } from "@/components/DualidadN4";
 import { VentureN4 } from "@/components/VentureN4";
 
 export default function Home() {
@@ -21,6 +22,7 @@ export default function Home() {
       <main>
         <VentureN4 venture="06" />
         <OrquestacionN4 sitio="Pay Mex Bitinvestment" modulo="Inversión, fondo y Quant Lab" />
+        <DualidadN4 sitio="Pay Mex Bitinvestment" modulo="Inversión, fondo y Quant Lab" />
         <Overview />
         <Products />
         <Kiilonova />
